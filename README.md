@@ -31,7 +31,6 @@ The script expects a CSV file with a header row.
 | `cadet_id` | The cadet ID to encode into the barcode |
 | `first_name` | First name |
 | `last_name` | Last name |
-| `unit` | Unit name to print on the label |
 
 
 ## Example CSV
